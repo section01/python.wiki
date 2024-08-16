@@ -1,10 +1,10 @@
 Welcome to the Python wiki!
 
 ### vscode アドオン
-Python
-Git Graph
-PostgreSQL
-ToDo Tree
+* Python
+* Git Graph
+* PostgreSQL
+* ToDo Tree
 
 ### 仮想環境生成
 `python -m venv ./venv`<br>
